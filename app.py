@@ -14,3 +14,10 @@ def home():
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
+
+
+def apply_coupon(total, code):
+    if code == "SAVE10":
+        return round(total * 0.9, 2)
+    return total 
+EOF
